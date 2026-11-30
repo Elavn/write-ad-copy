@@ -1,0 +1,44 @@
+# Ahjor and ajo in Nigeria
+
+Use this brief to prepare and critique an Ahjor assignment. Product facts come from the owner's pilot description. Research below describes particular groups or populations. Reconfirm product changes with the current brief and refresh economic evidence whenever the proposed copy depends on what is happening now. Evidence checked 30 November 2026.
+
+## Follow the money before choosing the hook
+
+**Identify the arrangement.** In a rotating savings and credit association, members contribute at intervals and the pooled amount goes to members in turn. Receiving early can bring a lump sum forward while contributions continue. Receiving later can mean contributing over time before a lump sum becomes available. The order, frequency, allocation and response to shortfalls depend on the group. A collector who visits individuals and later returns each person's own accumulated deposits under agreed terms operates differently. InterMedia’s Nigeria survey instrument distinguishes the two. Its 2013 data describe a historical population. For copy, ask which arrangement the brief means if collection versus rotation would change the promise. Avoid assuming what a local name means to a specific member. [Nigeria Financial Inclusion Insights survey, “Alternatives to a Bank Account”](https://efina.org.ng/wp-content/uploads/2019/01/Financial-Inclusion-Insights-Nigeria-Study-Preliminary-Findings-Peter-Goldstein-4-March-2014.pdf)
+
+**Whose turn, according to whom?** FAO’s account of southeastern Nigerian fishing communities describes local arrangements with shares, periodic payments and usually a predetermined rotation. In an Osun case study, management of one Ila-Orangun group described an initial period of contributions, selection by need and penalties for default. These are concrete reasons to ask an organiser how a particular group allocates turns. “When it’s your turn” works across more arrangements than a scene counting down to a guaranteed payday. Neither study establishes Ahjor's scheduling or enforcement rules. [FAO field account, esusu societies](https://www.fao.org/4/y1290e/y1290e0e.htm) · [Folorunso, interview with the Ila-Orangun group’s management](https://njap.org.ng/index.php/njap/article/view/8521)
+
+**Trust has an object.** In GSMA interviews and focus groups in urban and peri-urban Lagos, participants discussed the familiarity and social relationships surrounding ajo. Confidence in known contributors, confidence in a collector, confidence that a listed merchant will deliver, and confidence that a platform will resolve a dispute are four different beliefs. Find out which question the reader is asking. The owner says Ahjor selects stores for trust reasons. The defensible claim is who selects the stores. Any description of vetting, reimbursement or a guarantee needs the corresponding process or terms. [GSMA, Nigeria discussion and figure 4](https://www.gsma.com/mobilefordevelopment/wp-content/uploads/2024/01/Womens-Trust-of-Mobile-Money-and-Agents-in-Nigeria-and-Senegal_Eng.pdf)
+
+**Use African comparators to form questions.** Gugerty’s study of 70 rotating groups in western Kenya found evidence consistent with some members valuing a collective commitment to save. That raises a good Nigerian interview question: “What does contributing with this group let you do that saving on your own doesn’t?” It gives no basis for telling Nigerian members that they lack discipline. For a different African country, start a new location-specific check of terminology, practices, alternatives and economic conditions. [Gugerty, western Kenya study](https://doi.org/10.1086/508716)
+
+## Date the economic reality and identify the decision it changes
+
+In its **24 November 2026** communiqué, the Central Bank of Nigeria reported **14.06% national headline inflation year on year for October 2026**, down from **14.63% in September**. Slower annual inflation still means the overall index was higher than a year earlier. The World Bank’s **October 2026** Nigeria update also described elevated inflation weighing on household purchasing power. These findings justify checking whether a goal and the amount needed for it still match. They do not establish a local shop’s price, a particular family’s hardship, or the future price of an item. For a new campaign, start with the NBS release catalogue, verify period, measure and geography, and obtain a current comparable quote before using a product-price claim. [CBN communiqué 165](https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf) · [NBS CPI release catalogue](https://microdata.nigerianstat.gov.ng/index.php/catalog/154/related-materials) · [World Bank’s October assessment](https://www.worldbank.org/en/news/press-release/2026/10/08/higher-revenues-better-lives-strengthening-state-spending-for-growth-jobs-services)
+
+**Creative consequence.** A member can want the same item for months and still make a sensible decision to keep the payout flexible. The group's contribution, the member's preferred use, the shop's asking price and the merchant's availability can move independently. A higher national price index cannot establish that this member's specific purchase became dearer. A current merchant quote could support a narrowly dated price. A documented price-lock policy would be needed for a promise about what a later turn will buy.
+
+## Compare the problem with the pilot
+
+**Owner-confirmed scope.** Ahjor is testing an option to direct pooled funds to a merchant. Ahjor determines which stores appear. The member can choose a destination from that list. Members cannot add their own stores. Fees, prices, guaranteed dates, default cover, refund terms, named merchant participation, fulfilment and recruitment are open unless separately confirmed.
+
+| Situation to investigate | How it changes the copy |
+|---|---|
+| The member already picked an item and a shop. | A direct payout could suit that plan if the shop is listed. Lead with the decision the member can make. Compare with the ordinary alternative of receiving the money and paying the shop themselves. Evidence would be needed to call the pilot cheaper, faster or universally preferable. |
+| Another member misses a contribution or the group changes the order. | The problem is upstream of the merchant decision. A store list supplies no remedy. Avoid promises about receiving the full pot or receiving on time. |
+| A household expense takes priority after the member has made a shopping plan. | The change may be deliberate. Respect the value of flexibility. An open question about what happened can teach more than portraying the saver as careless. |
+| The preferred shop is missing, or the item costs more by the member’s turn. | Availability of a payout destination and affordability are separate. Explain the list restriction. Ask about the shop or a dated quote if the idea depends on it. Making a payment does not lock a price or confirm stock. |
+
+## Replay a real copy decision
+
+**Brief.** An awareness carousel for existing ajo members who already have a purchase in mind. No invitation, confirmed price or tester testimony.
+
+| Candidate | Critique and decision |
+|---|---|
+| “Buy it before your ajo loses value.” | The urgency suggests that paying a listed shop protects purchasing power. The dated economic evidence cannot support that product promise. Reject. |
+| “We’ve picked stores you can trust.” | It converts an owner’s reason for selecting stores into a buyer assurance. “Ahjor chooses which shops appear in the pilot” states the process. Use this direct version for a question about who controls the list. |
+| “You’ve kept the freezer measurements. You’ve kept the seller’s number. Is the shop on the list?” | Concrete preparation gives the buyer a stake in the answer, and store eligibility is the real decision. Use the scene as a hypothetical for a purchase-focused audience. For a broad research post, open with what members did on their last turn so people who never chose a shop can answer. |
+
+**Example execution.** Cover: “Say you’ve kept the freezer measurements. And the seller’s number.” Second card: “Your ajo turn comes. Is that shop on Ahjor’s list?” Third card: “In the Ahjor pilot, you can send your payout straight to a shop on the list. Ahjor picks the shops. You choose which one.” The hypothetical makes room for recognition without putting words in a tester's mouth. The copy stops at choosing a payment destination.
+
+**Questions when evidence would change the draft.** For a member, “Walk me through your last turn, from hearing it was yours to what you did with the money.” For an organiser, “What happened the last time someone paid late?” For the pilot owner, “What will a member actually see if the shop they want isn't listed?” Use whichever question resolves the live choice. When speaking to a member with an urgent expense, retire the purchase-led example.
